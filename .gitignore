@@ -1,0 +1,131 @@
+# Python virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch models and checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+models/
+results/
+*.onnx
+*.torchscript
+
+# Data and cache (DO NOT UPLOAD DATASETS)
+data/
+data_cache/
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.bin
+*.pcd
+
+# Logs and visualizations
+logs/
+wandb/
+tensorboard/
+visualizations/
+test_visualizations/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# Operating system
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Test and temporary files
+test_*.py
+*.tmp
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Configuration files with sensitive information
+configs/*.local.yaml
+*.secret.yaml
+*.env
+.env.local
+
+# CARLA related (if included in project)
+CarlaUE4/
+*.exe
+
+# Kaggle upload packages (generated files)
+kaggle_upload_parallel/
+robotics_kaggle.zip
+robotics_kaggle_parallel.zip
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Screenshots and images (except documentation)
+*.png
+*.jpg
+*.jpeg
+!docs/**/*.png
+!docs/**/*.jpg
+!docs/**/*.jpeg
+!docs-zh/**/*.png
+!docs-zh/**/*.jpg
+!docs-zh/**/*.jpeg
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+!robotics_kaggle.zip
+!robotics_kaggle_parallel.zip
+
+# Chinese documentation (exclude from GitHub)
+docs-zh/
+

@@ -1,0 +1,58 @@
+training:
+  num_episodes: 1000
+  batch_size: 256
+  start_training_step: 1000
+  update_frequency: 1
+  eval_frequency: 10
+  save_frequency: 50
+  checkpoint_dir: 'checkpoints/highway'
+  use_wandb: true
+  wandb_project: 'autonomous-driving-rl'
+
+sac:
+  actor_lr: 0.0003
+  critic_lr: 0.0003
+  alpha_lr: 0.0003
+  gamma: 0.99
+  tau: 0.005
+  alpha: 0.2
+  auto_tune_alpha: true
+  replay_buffer_capacity: 1000000
+  prioritized_replay: false
+
+perception:
+  camera_feature_dim: 256
+  lidar_feature_dim: 256
+  state_dim: 512
+  use_single_camera: true
+  pretrained_backbone: true
+  freeze_backbone: false
+
+environment:
+  host: 'localhost'
+  port: 2000
+  map_name: 'Town04'  # Highway
+  target_speed: 30.0
+  max_episode_steps: 1000
+  num_traffic_vehicles: 30
+  num_pedestrians: 0
+  weather: 'ClearNoon'
+
+reward:
+  weight_safety: 8.0
+  weight_efficiency: 3.0  # Higher for highway
+  weight_comfort: 1.0
+  weight_progress: 2.0
+  weight_rules: 5.0
+  target_speed: 30.0
+  safe_distance: 5.0
+  near_miss_threshold: 2.0
+
+device: 'cuda'
+seed: 42
+
+
+
+
+
+

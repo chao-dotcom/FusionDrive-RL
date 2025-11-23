@@ -1,0 +1,50 @@
+# ============================================
+# 自动驾驶深度强化学习系统 - 依赖列表
+# ============================================
+
+# 核心深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 数据处理
+h5py>=3.9.0
+pillow>=10.0.0
+opencv-python>=4.8.0
+
+# CARLA 模拟器（可选，需要单独安装）
+# CARLA需要从官方网站下载并安装: https://carla.org/
+# 安装后，运行 scripts/install_carla.py 或 scripts/setup_carla.ps1/setup_carla.sh
+# 或者手动安装: pip install <CARLA_PATH>/PythonAPI/carla/dist/carla-*.whl
+# carla>=0.9.14  # 通常不能直接从pip安装，需要从CARLA安装目录安装
+
+# 数据集支持（可选）
+# nuscenes-devkit>=1.1.0
+# waymo-open-dataset-tf-2-11-0>=1.4.0
+
+# 强化学习框架（可选）
+# gymnasium>=0.29.0
+# stable-baselines3>=2.0.0
+
+# 可视化与日志
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tensorboard>=2.13.0
+# wandb>=0.15.0  # 可选，用于实验跟踪
+
+# 配置管理
+pyyaml>=6.0
+# dataclasses-json>=0.6.0  # 可选
+
+# C++ 绑定（可选，用于C++集成）
+# pybind11>=2.11.0
+
+# 工具库
+tqdm>=4.66.0
+cloudpickle>=3.0.0
+
+# 开发工具
+pytest>=7.4.0
+# black>=23.0.0  # 代码格式化（可选）
+# flake8>=6.0.0  # 代码检查（可选）

@@ -1,0 +1,58 @@
+training:
+  num_episodes: 2000
+  batch_size: 256
+  start_training_step: 1000
+  update_frequency: 1
+  eval_frequency: 10
+  save_frequency: 50
+  checkpoint_dir: 'checkpoints/urban'
+  use_wandb: true
+  wandb_project: 'autonomous-driving-rl'
+
+sac:
+  actor_lr: 0.0003
+  critic_lr: 0.0003
+  alpha_lr: 0.0003
+  gamma: 0.99
+  tau: 0.005
+  alpha: 0.2
+  auto_tune_alpha: true
+  replay_buffer_capacity: 1000000
+  prioritized_replay: true  # Use prioritized for complex scenarios
+
+perception:
+  camera_feature_dim: 256
+  lidar_feature_dim: 256
+  state_dim: 512
+  use_single_camera: false  # Multi-camera for urban
+  pretrained_backbone: true
+  freeze_backbone: false
+
+environment:
+  host: 'localhost'
+  port: 2000
+  map_name: 'Town01'  # Urban
+  target_speed: 20.0
+  max_episode_steps: 1500
+  num_traffic_vehicles: 50
+  num_pedestrians: 20
+  weather: 'ClearNoon'
+
+reward:
+  weight_safety: 15.0  # Higher safety weight for urban
+  weight_efficiency: 0.5
+  weight_comfort: 1.0
+  weight_progress: 1.5
+  weight_rules: 8.0  # Higher rule compliance weight
+  target_speed: 20.0
+  safe_distance: 5.0
+  near_miss_threshold: 2.0
+
+device: 'cuda'
+seed: 42
+
+
+
+
+
+
